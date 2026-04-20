@@ -1,0 +1,61 @@
+accession,length,BLAST_score,type,type_support,virus,VP1_type_support,subgenogroup,subgenogroup_support
+OR129548,7174,82.515335,Enterovirus A71,100.0,Enterovirus A71,100.0,E,100.0
+OR129539,6932,81.97691,Enterovirus A120,100.0,Enterovirus A120,100.0,,
+PQ525258,7385,85.42064,Coxsackievirus B3,100.0,Coxsackievirus B3,100.0,,
+PQ525257,7386,85.43795,Coxsackievirus B3,100.0,Coxsackievirus B3,100.0,,
+PQ525256,7361,95.914474,Coxsackievirus A16,100.0,Coxsackievirus A16,100.0,B1b,96.0
+PQ525255,7428,93.294655,Coxsackievirus A10,87.0,Coxsackievirus A10,100.0,,
+PQ525254,7428,94.0232,Coxsackievirus A10,86.0,Coxsackievirus A10,100.0,,
+PQ525253,7428,93.47005,Coxsackievirus A10,94.0,Coxsackievirus A10,100.0,,
+PQ525252,7364,89.61428,Coxsackievirus A4,100.0,Coxsackievirus A4,100.0,,
+PQ525251,7364,89.61428,Coxsackievirus A4,100.0,Coxsackievirus A4,100.0,,
+PQ525250,7410,82.30436,Could not assign,100.0,Coxsackievirus A2,100.0,,
+PQ525249,7420,82.39914,Could not assign,100.0,Coxsackievirus A2,100.0,,
+PQ525248,7365,837884,Could not assign,100.0,Coxsackievirus A2,100.0,,
+PV879600,7324,92.638626,Coxsackievirus A10,94.0,Coxsackievirus A10,100.0,,
+PV879599,7354,92.46668,Coxsackievirus A6,99.0,Coxsackievirus A6,100.0,,
+PV879598,7243,92.32044,Coxsackievirus A6,99.0,Coxsackievirus A6,100.0,,
+PV879597,7305,92.26557,Coxsackievirus A6,99.0,Coxsackievirus A6,100.0,,
+PV879596,6538,92.25471,Coxsackievirus A6,100.0,Coxsackievirus A6,100.0,,
+PV879595,7341,92.303505,Coxsackievirus A6,98.0,Coxsackievirus A6,100.0,,
+PV879593,7398,92.48446,Coxsackievirus A6,99.0,Coxsackievirus A6,100.0,,
+PV879592,7360,92.26587,Coxsackievirus A6,98.0,Coxsackievirus A6,100.0,,
+PV879591,6846,91.26498,Coxsackievirus A6,100.0,Coxsackievirus A6,100.0,,
+PV879590,7359,935274,Coxsackievirus A6,99.0,Coxsackievirus A6,100.0,,
+PV879589,6534,92.913994,Coxsackievirus A6,94.0,Coxsackievirus A6,100.0,,
+PV879586,7321,93.94891,Coxsackievirus A6,99.0,Coxsackievirus A6,100.0,,
+PV879585,7382,93.836365,Coxsackievirus A6,99.0,Coxsackievirus A6,100.0,,
+PV879583,6065,89.3782,Coxsackievirus A4,100.0,Coxsackievirus A4,100.0,,
+PV879582,6821,84.08391,Coxsackievirus A4,100.0,Coxsackievirus A4,100.0,,
+PV879580,7422,84.323006,Coxsackievirus A4,100.0,Coxsackievirus A4,100.0,,
+PV879579,7317,84.21629,Coxsackievirus A4,100.0,Coxsackievirus A4,100.0,,
+PV879578,6480,82.56102,Coxsackievirus A2,100.0,Coxsackievirus A2,100.0,,
+PV879577,7274,83.36541,Could not assign,100.0,Coxsackievirus A2,100.0,,
+PQ592140,7332,87.21866,Enterovirus A76,100.0,Enterovirus A76,100.0,,
+PP621653,7288,84.061165,Enterovirus A71,100.0,Enterovirus A71,100.0,C1,100.0
+PP621652,7288,84.061165,Enterovirus A71,100.0,Enterovirus A71,100.0,C1,100.0
+PP621629,7410,84.05778,Enterovirus A71,100.0,Enterovirus A71,100.0,C1,100.0
+PP621628,7390,84.01462,Enterovirus A71,100.0,Enterovirus A71,100.0,C1,100.0
+PP621606,7432,84.54191,Coxsackievirus A4,100.0,Coxsackievirus A4,100.0,,
+PP621603,7408,87.34314,Enterovirus A76,100.0,Enterovirus A76,100.0,,
+PP461544,7312,84.32928,Coxsackievirus A4,100.0,Coxsackievirus A4,100.0,,
+OP806304,7313,963752,Enterovirus A71,100.0,Enterovirus A71,100.0,C4,100.0
+NC_001612,7413,100.0,Coxsackievirus A16,100.0,Coxsackievirus A16,100.0,A,100.0
+OK397297,7361,76.41548,Could not assign,100.0,Enterovirus A122,100.0,,
+MW713442,7454,94.029045,Coxsackievirus A6,97.0,Coxsackievirus A6,100.0,,
+MN427525,7370,82.78155,Enterovirus A92,95.0,Enterovirus A92,100.0,,
+MN419014,7401,83.44164,Could not assign,100.0,Coxsackievirus A2,100.0,,
+MG212485,7395,97.39013,Enterovirus A71,100.0,Enterovirus A71,100.0,C2,100.0
+MH685713,7242,83.09626,Enterovirus A71,100.0,Enterovirus A71,100.0,Could not assign,
+KM402021,7421,96.04321,Enterovirus A71,100.0,Enterovirus A71,100.0,C4,99.0
+KM402020,7416,98.08264,Coxsackievirus A16,100.0,Coxsackievirus A16,100.0,B1b,98.0
+KM402019,7415,98.06913,Coxsackievirus A16,100.0,Coxsackievirus A16,100.0,B1b,99.0
+HQ456313,7405,97.27212,Enterovirus A71,100.0,Enterovirus A71,100.0,C4,100.0
+HQ456312,7405,98.29845,Enterovirus A71,100.0,Enterovirus A71,100.0,C4,100.0
+HQ456311,7405,98.29845,Enterovirus A71,100.0,Enterovirus A71,100.0,C4,100.0
+HQ456310,7405,98.23092,Enterovirus A71,100.0,Enterovirus A71,100.0,C4,100.0
+HQ456309,7405,98.37948,Enterovirus A71,100.0,Enterovirus A71,100.0,C4,100.0
+HQ456308,7405,97.366646,Enterovirus A71,100.0,Enterovirus A71,100.0,C4,100.0
+HQ456307,7405,97.56921,Enterovirus A71,100.0,Enterovirus A71,100.0,C4,100.0
+HQ456306,7405,97.38015,Enterovirus A71,100.0,Enterovirus A71,100.0,C4,100.0
+HQ456305,7405,9791086,Enterovirus A71,100.0,Enterovirus A71,100.0,C4,100.0

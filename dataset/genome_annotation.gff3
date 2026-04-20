@@ -1,0 +1,17 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+##sequence-region NC_001612.1 1 7413
+##species https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=138948
+NC_001612.1	RefSeq	region	1	7413	.	+	.	ID=NC_001612.1:1..7413;Dbxref=taxon:138948;gbkey=Src;genome=genomic;mol_type=genomic RNA;old-name=Human enterovirus A
+NC_001612.1	RefSeq	CDS	751	957	.	+	.	Name=VP4;gbkey=Prot;product=VP4 (1A);protein_id=NP_740526.1;ID=id-NP_042242.1:1..69
+NC_001612.1	RefSeq	CDS	958	1719	.	+	.	Name=VP2;gbkey=Prot;product=VP2 (1B);protein_id=NP_740527.1;ID=id-NP_042242.1:70..323
+NC_001612.1	RefSeq	CDS	1720	2445	.	+	.	Name=VP3;gbkey=Prot;product=VP3 (1C);protein_id=NP_740528.1;ID=id-NP_042242.1:324..565
+NC_001612.1	RefSeq	CDS	2446	3336	.	+	.	Name=VP1;gbkey=Prot;product=VP1 (1D);protein_id=NP_740529.1;ID=id-NP_042242.1:566..862
+NC_001612.1	RefSeq	CDS	3337	3786	.	+	.	Name=2A;gbkey=Prot;product=2A;protein_id=NP_740530.1;ID=id-NP_042242.1:863..1012
+NC_001612.1	RefSeq	CDS	3787	4083	.	+	.	Name=2B;gbkey=Prot;product=2B;protein_id=NP_740531.1;ID=id-NP_042242.1:1013..1111
+NC_001612.1	RefSeq	CDS	4084	5070	.	+	.	Name=2C;gbkey=Prot;product=2C;protein_id=NP_740532.1;ID=id-NP_042242.1:1112..1440
+NC_001612.1	RefSeq	CDS	5071	5328	.	+	.	Name=3A;gbkey=Prot;product=3A;protein_id=NP_740533.1;ID=id-NP_042242.1:1441..1526
+NC_001612.1	RefSeq	CDS	5329	5394	.	+	.	Name=3B;product=3B;gbkey=Prot;protein_id=NP_740534.1;ID=id-NP_042242.1:1527..1548
+NC_001612.1	RefSeq	CDS	5395	5943	.	+	.	Name=3C;gbkey=Prot;product=3C;protein_id=NP_740535.1;ID=id-NP_042242.1:1549..1731
+NC_001612.1	RefSeq	CDS	5944	7329	.	+	.	Name=3D;product=3D;gbkey=Prot;protein_id=NP_740536.1;ID=id-NP_042242.1:1732..2193
